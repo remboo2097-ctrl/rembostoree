@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website RemboStore</title>
+  <style>
+    body {
+      font-family:'Segoe UI',  sans-serif;
+      background:linear-gradient(to bottom right, #0f2027, #203a43, #2c5364);;
+      text-align: center;
+      padding: 40px;
+    }
+    .profile-img {
+      width: 100px;
+      border-radius: 50%;
+    }
+    .link-button {
+      display: block;
+      margin: 15px auto;
+      padding: 15px 25px;
+      background-color: black;
+      color: whitesmoke;
+      text-decoration: none;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 400px;
+      font-size: 16px;
+    }
+    .link-button:hover {
+      background-color: #1182df;}
+    .link-cihuy:hover {
+      background-color: white;
+    }
+    .link-cihuy {
+      display: block;
+      margin: 15px auto;
+      padding: 15px 25px;
+      background-color: #909090;
+      color: whitesmoke;
+      text-decoration: none;
+      border-radius: 5px;
+      width: 60%;
+      max-width: 400px;
+      font-size: 16px;
+    }
+
+    /* Tombol hamburger - background putih, ikon hitam */
+    .hamburger {
+      font-size: 30px;
+      cursor: pointer;
+      padding: 15px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      color: black;
+      z-index: 1001;
+      border-bottom-right-radius: 8px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background-color: black;
+      overflow-x: hidden;
+      transition: 0.3s;
+      padding-top: 60px;
+      color: white;
+      z-index: 1000;
+    }
+
+    .sidebar a.closebtn {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 30px;
+      text-decoration: none;
+      color: white;
+    }
+
+  </style>
+</head>
+<body>
+
+  <img src="https://iili.io/KutKXun.png" alt="Foto Profil" class="profile-img">
+  <h1 style="color: black";>REMBOSTORE</h1>
+  <p style="color: black";> Aplikasi Premium & Suntik Sosmed</p>
+
+  <!-- Tombol Hamburger -->
+  <div class="hamburger" onclick="toggleSidebar()">
+    &#9776;
+  </div>
+
+  <!-- Sidebar -->
+  <div id="sidebar" class="sidebar">
+    <a href="javascript:void(0)" class="closebtn" onclick="toggleSidebar()">&times;</a>
+    <a class="link-cihuy" href="https://wa.me/6285355614545" target="_blank">Whatsapp Admin</a>
+    <a class="link-cihuy" href="https://wa.me/6285355614545" target="_blank">Grup Whatsapp</a>
+  </div>
+
+  <!-- Konten Utama -->
+  <a class="link-button" href="https://tiktokrembo.netlify.app/" target="_blank">Tiktok </a>
+
+  <a class="link-button" href="https://capcutrembo.netlify.app/" target="_blank">Capcut </a>
+
+  <a class="link-button" href="https://canvarembo.netlify.app/" target="_blank">Canva Premium</a>
+
+  <a class="link-button" href="https://youtuberembo.netlify.app" target="_blank">YouTube Premium</a>
+
+  <a class="link-button" href="https://netrembo.netlify.app/" target="_blank">Netflix Premium </a>
+
+  <a class="link-button" href="https://viurembo.netlify.app/" target="_blank">Viu Premium </a>
+
+  <a class="link-button" href="https://spotifyrembo.netlify.app/" target="_blank">Spotify Premium </a>
+
+  <a class="link-button" href="https://alightmotionrembo.netlify.app/" target="_blank">Alight Motion </a>
+
+  <a class="link-button" href="https://jasawebrembo.netlify.app/" target="_blank">Jasa Buat Website</a>
+
+  <script>
+    function toggleSidebar() {
+      const sidebar = document.getElementById("sidebar");
+      if (sidebar.style.width === "250px") {
+        sidebar.style.width = "0";
+      } else {
+        sidebar.style.width = "250px";
+      }
+    }
+  </script>
+  
+</body>
+</body>
+</html>

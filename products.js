@@ -4,6 +4,7 @@ const PRODUCTS = {
     description: "Akun Pro & Edu",
     adminWa: "6283844641151",
     qr: "https://iili.io/KRjODjS.md.jpg",
+    timer: 300,
     items: [
       { name: "CANVA 1B", price: 5000 },
       { name: "CANVA 3B", price: 7000 },
@@ -17,21 +18,11 @@ const PRODUCTS = {
     description: "Followers • Likes • Views",
     adminWa: "6283844641151",
     qr: "https://iili.io/KRjODjS.md.jpg",
+    timer: 300,
     items: [
       { name: "Followers 1K", price: 10000 },
       { name: "Likes 1K", price: 8000 },
       { name: "Views 10K", price: 5000 }
-    ]
-  },
-
-  spotify: {
-    title: "Spotify Premium",
-    description: "Individual / Family",
-    adminWa: "6283844641151",
-    qr: "https://iili.io/KRjODjS.md.jpg",
-    items: [
-      { name: "1 Bulan", price: 15000 },
-      { name: "3 Bulan", price: 40000 }
     ]
   }
 }

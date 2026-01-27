@@ -57,14 +57,15 @@ button {
 </head>
 <body>
 
-<h1>RemboStore</h1>
+<header>
+  <h1>RemboStore</h1>
+  <nav>
+    <a href="/canva" onclick="route(event)">Canva</a>
+    <a href="/tiktok" onclick="route(event)">Tiktok</a>
+  </nav>
+</header>
 
-<a href="/canva" onclick="route(event)">Canva</a>
-<a href="/tiktok" onclick="route(event)">Tiktok</a>
-<a href="/spotify" onclick="route(event)">Spotify</a>
-
-<div id="app"></div>
-
+<div id="app" class="container"></div>
 <script src="products.js"></script>
 <script src="app.js"></script>
 </body>
